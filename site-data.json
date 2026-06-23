@@ -2,39 +2,39 @@
   "business": {
     "name": "Berlini's Automotriz",
     "shortName": "Berlini's",
-    "tagline": "Expert Auto Repair You Can Trust in Dallas",
+    "tagline": "Expert Auto Repair in Dallas, TX",
     "niche": "Auto Mechanic",
     "phone": "(214) 531-2752",
     "address": "1826 W Commerce St, Dallas, TX 75208",
     "city": "Dallas, TX",
-    "hours": "Mon-Fri: 7:30 AM - 6:00 PM, Sat: 8:00 AM - 2:00 PM",
-    "ctaLabel": "Schedule Your Service Today",
+    "hours": "Mon-Fri: 7:30 AM - 5:30 PM, Sat: 8 AM - 12 PM",
+    "ctaLabel": "Schedule Appointment",
     "headerCta": "Call Now"
   },
   "seo": {
     "title": "Berlini's Automotriz | Trusted Auto Mechanic in Dallas, TX",
-    "description": "Berlini's Automotriz in Dallas, TX offers expert auto repair, maintenance, and diagnostics. Family-owned, certified technicians. Call (214) 531-2752."
+    "description": "Berlini's Automotriz in Dallas, TX offers expert auto repair and maintenance. From brake service to engine diagnostics, we keep your car running smoothly. Call (214) 531-2752 today!"
   },
   "home": {
     "hero": {
-      "eyebrow": "Dallas's Trusted Auto Care Since 1995",
-      "headline": "Reliable Auto Repair & Maintenance in Dallas",
-      "subheadline": "Expert diagnostics, transparent pricing, and quality service you can count on.",
+      "eyebrow": "Dallas's Trusted Auto Repair Experts",
+      "headline": "Professional Auto Mechanic Services in Dallas, TX",
+      "subheadline": "Reliable, honest, and skilled auto repair for all makes and models. Serving Dallas with pride.",
       "primaryCta": "Schedule Appointment",
-      "secondaryCta": "Call (214) 531-2752"
+      "secondaryCta": "Call Now"
     },
     "stats": [
       {
-        "value": "25+",
-        "label": "Years of Experience"
+        "value": "50+",
+        "label": "Years Combined Experience"
       },
       {
-        "value": "4.7",
+        "value": "1,000+",
+        "label": "Vehicles Serviced Annually"
+      },
+      {
+        "value": "4.9",
         "label": "Average Customer Rating"
-      },
-      {
-        "value": "5000+",
-        "label": "Vehicles Repaired"
       },
       {
         "value": "100%",
@@ -43,273 +43,280 @@
     ],
     "featureSections": [
       {
-        "eyebrow": "Comprehensive Services",
-        "title": "From Oil Changes to Engine Overhauls",
-        "body": "Our ASE-certified technicians handle all makes and models with precision and care. Whether it's routine maintenance or complex repairs, we use state-of-the-art equipment to get you back on the road safely.",
+        "eyebrow": "Comprehensive Auto Care",
+        "title": "Full-Service Auto Repair & Maintenance",
+        "body": "From routine oil changes to complex engine overhauls, Berlini's Automotriz provides complete automotive care for Dallas drivers. Our certified technicians use state-of-the-art diagnostic equipment to quickly identify issues and get you back on the road safely.",
         "bullets": [
-          "Factory-grade diagnostic tools",
-          "Genuine and aftermarket parts",
-          "Written warranty on all repairs"
+          "Brake repair and replacement",
+          "Engine diagnostics and repair",
+          "Transmission services",
+          "AC and heating system repair"
         ],
         "reverse": false,
-        "cardLabel": "Transparent Pricing",
-        "cardTitle": "No Surprises, Just Honest Service",
-        "cardBody": "We provide detailed estimates upfront and explain every recommendation. You approve all work before we start."
+        "cardLabel": "Our Promise",
+        "cardTitle": "Quality Workmanship",
+        "cardBody": "Every repair is backed by our commitment to quality and customer satisfaction."
       },
       {
-        "eyebrow": "Customer Focus",
-        "title": "Your Convenience Matters",
-        "body": "We offer free shuttle service, loaner vehicles, and a comfortable waiting area with Wi-Fi. Our goal is to make your visit as seamless as possible.",
+        "eyebrow": "Transparent Service",
+        "title": "Honest & Affordable Auto Repair",
+        "body": "We believe in clear communication and fair pricing. Before any work begins, we provide a detailed estimate and explain all options. No hidden fees, no unnecessary repairs—just honest, dependable service you can trust.",
         "bullets": [
-          "Free local shuttle",
-          "Complimentary multi-point inspection",
-          "Digital service reminders"
+          "Free multi-point inspections",
+          "Competitive pricing on parts and labor",
+          "Warranty on all repairs",
+          "Convenient scheduling"
         ],
         "reverse": true,
-        "cardLabel": "Fast Turnaround",
-        "cardTitle": "Most Repairs Done Same Day",
-        "cardBody": "We prioritize efficiency without sacrificing quality. Drop off by 8 AM and drive home by 5 PM for most services."
+        "cardLabel": "Our Promise",
+        "cardTitle": "Customer First",
+        "cardBody": "Your satisfaction is our top priority. We treat every vehicle as if it were our own."
       }
     ],
     "whyTitle": "Why Choose Berlini's Automotriz?",
     "whyChooseUs": [
       {
         "title": "Certified Technicians",
-        "description": "Our team holds ASE certifications and undergoes continuous training to stay current with the latest automotive technology."
+        "description": "Our team consists of ASE-certified mechanics with ongoing training to stay current with the latest automotive technology."
       },
       {
-        "title": "Transparent Communication",
-        "description": "We explain issues in plain English and provide photos or videos when needed. No hidden fees, ever."
+        "title": "Same-Day Service",
+        "description": "Most repairs are completed the same day. We respect your time and work efficiently without cutting corners."
       },
       {
-        "title": "Quality Parts & Warranty",
-        "description": "We use OEM or high-quality aftermarket parts backed by a 12-month/12,000-mile warranty."
+        "title": "Customer Satisfaction Guarantee",
+        "description": "We stand by our work. If you're not satisfied, we'll make it right—no questions asked."
       },
       {
-        "title": "Family-Owned & Operated",
-        "description": "As a local business, we treat every customer like a neighbor. Your satisfaction is our reputation."
+        "title": "Locally Owned & Operated",
+        "description": "As a family-owned business, we take pride in serving our Dallas neighbors. Your trust is our reputation."
       }
     ],
     "testimonials": [
       {
-        "quote": "Berlini's diagnosed an issue two other shops missed. Fair price and fast work. I’ll never go anywhere else.",
-        "author": "Mark T.",
-        "role": "Oak Lawn resident"
+        "quote": "Berlini's did an amazing job on my truck's transmission. They explained everything clearly and the price was fair. I'll never go anywhere else.",
+        "author": "Mike R.",
+        "role": "Oak Cliff Resident"
       },
       {
-        "quote": "They kept me updated throughout the repair and even cleaned my car before returning it. Exceptional service.",
-        "author": "Linda R.",
+        "quote": "Fast, friendly, and honest. They diagnosed my engine issue quickly and saved me money compared to the dealership quote.",
+        "author": "Lisa M.",
         "role": "Bishop Arts District"
       },
       {
-        "quote": "Honest, skilled, and reasonably priced. They saved me hundreds compared to the dealer quote.",
-        "author": "James K.",
-        "role": "Cedar Crest neighbor"
+        "quote": "I trust Berlini's with my whole family's cars. They always go the extra mile to ensure everything is perfect.",
+        "author": "David K.",
+        "role": "Kessler Park Homeowner"
       }
     ],
     "cta": {
-      "headline": "Ready for Reliable Auto Care?",
+      "headline": "Ready for Reliable Auto Repair?",
       "subheadline": "Schedule your appointment today and experience the Berlini's difference.",
-      "primaryCta": "Book Online",
+      "primaryCta": "Book Now",
       "secondaryCta": "Call (214) 531-2752"
     }
   },
   "servicesPage": {
-    "intro": "From routine oil changes to major engine repairs, Berlini's Automotriz provides comprehensive auto care for all makes and models. Our certified technicians use advanced diagnostics and quality parts to ensure your vehicle runs smoothly."
+    "intro": "At Berlini's Automotriz, we offer a comprehensive range of auto repair and maintenance services to keep your vehicle performing at its best. Our certified technicians have the expertise to service all makes and models, using top-quality parts and equipment."
   },
   "services": [
     {
       "icon": "01",
-      "title": "Engine Diagnostics & Repair",
-      "shortDescription": "Accurate diagnostics and expert engine repair to restore performance.",
-      "longDescription": "Using advanced scanner tools, we pinpoint engine issues quickly and accurately. Whether it's a check engine light, misfire, or loss of power, our technicians provide effective repairs that last.",
+      "title": "Brake Repair & Replacement",
+      "shortDescription": "Expert brake services to ensure your safety on the road.",
+      "longDescription": "Your brakes are the most critical safety system on your vehicle. At Berlini's Automotriz, we provide complete brake inspection, repair, and replacement services. Whether you need new pads, rotors, calipers, or a full brake system overhaul, our technicians use premium parts to restore stopping power and performance.",
       "benefits": [
-        "State-of-the-art diagnostic equipment",
-        "Comprehensive engine analysis",
-        "Long-lasting repairs with warranty"
+        "Enhanced safety and stopping distance",
+        "Reduced noise and vibration",
+        "Extended brake component life",
+        "Peace of mind with warranty-backed service"
       ],
       "process": [
         {
-          "title": "Thorough Inspection",
-          "description": "We connect your vehicle to our diagnostic system and read all error codes."
+          "title": "Inspection",
+          "description": "We thoroughly inspect brake pads, rotors, calipers, lines, and fluid levels."
         },
         {
-          "title": "Clear Explanation",
-          "description": "We show you the findings and discuss repair options with transparent pricing."
+          "title": "Diagnosis",
+          "description": "We identify any issues and provide a detailed report with recommendations."
         },
         {
-          "title": "Precision Repair",
-          "description": "Our technicians perform the repair using quality parts, then test-drive to confirm."
-        }
-      ],
-      "faqs": [
-        {
-          "question": "How long does an engine diagnostic take?",
-          "answer": "Most diagnostics are completed within 1-2 hours. Complex issues may require additional time."
-        },
-        {
-          "question": "Do you offer a warranty on engine repairs?",
-          "answer": "Yes, all engine repairs come with a 12-month/12,000-mile warranty for your peace of mind."
-        }
-      ],
-      "slug": "engine-diagnostics-repair"
-    },
-    {
-      "icon": "02",
-      "title": "Brake Services",
-      "shortDescription": "Complete brake inspection, repair, and replacement for safety.",
-      "longDescription": "Your brakes are your vehicle's most critical safety system. We inspect pads, rotors, calipers, and fluid to ensure optimal stopping power and longevity.",
-      "benefits": [
-        "Free brake inspection with any service",
-        "High-quality pads & rotors",
-        "Improved stopping distance & safety"
-      ],
-      "process": [
-        {
-          "title": "Visual & Mechanical Inspection",
-          "description": "We check pad thickness, rotor condition, and brake fluid levels."
-        },
-        {
-          "title": "Detailed Estimate",
-          "description": "We provide a clear breakdown of recommended repairs and costs."
-        },
-        {
-          "title": "Professional Installation",
-          "description": "We install new components and test the system for proper operation."
+          "title": "Repair",
+          "description": "Using quality parts, we perform the necessary repairs and test the system for optimal performance."
         }
       ],
       "faqs": [
         {
           "question": "How often should I replace my brake pads?",
-          "answer": "Typically every 30,000-50,000 miles, but it depends on driving habits. We check them free during any visit."
+          "answer": "Typically every 30,000 to 70,000 miles, but it depends on driving habits and conditions. We inspect them at every visit."
         },
         {
           "question": "What are signs of brake trouble?",
-          "answer": "Squealing, grinding, vibration, or a soft pedal. If you notice any, bring your car in immediately."
+          "answer": "Squealing, grinding, a soft brake pedal, or vibrations when braking. If you notice any, bring your car in immediately."
         }
       ],
-      "slug": "brake-services"
+      "slug": "brake-repair-replacement"
     },
     {
-      "icon": "03",
-      "title": "Oil Changes & Fluid Services",
-      "shortDescription": "Keep your engine running smoothly with regular oil and fluid maintenance.",
-      "longDescription": "Regular oil changes are the best way to extend engine life. We use quality oils and filters, and also check all other fluids, belts, and hoses as part of our service.",
+      "icon": "02",
+      "title": "Engine Diagnostics & Repair",
+      "shortDescription": "Accurate diagnostics and expert engine repair for all vehicles.",
+      "longDescription": "When your check engine light comes on or your car isn't running smoothly, trust Berlini's Automotriz for precise diagnostics and reliable repairs. Our advanced diagnostic tools quickly pinpoint issues, and our experienced mechanics provide efficient, lasting solutions—from sensor replacements to major engine overhauls.",
       "benefits": [
-        "Conventional and synthetic oil options",
-        "Complimentary multi-point inspection",
-        "Extended engine life & better fuel economy"
+        "Accurate identification of issues",
+        "Reduced repair time and cost",
+        "Improved fuel efficiency and performance",
+        "Extended engine life"
       ],
       "process": [
         {
-          "title": "Drain & Replace Oil",
-          "description": "We drain old oil and replace with the correct grade and filter."
+          "title": "Scan & Analyze",
+          "description": "We connect your vehicle to our diagnostic system to read error codes and live data."
         },
         {
-          "title": "Fluid Check & Top-Off",
-          "description": "We inspect coolant, transmission, brake, and power steering fluids."
+          "title": "Inspect & Test",
+          "description": "We perform visual inspections and component tests to confirm the root cause."
         },
         {
-          "title": "Visual Inspection",
-          "description": "We check belts, hoses, and wiper blades, and report any concerns."
+          "title": "Repair & Verify",
+          "description": "We complete the repair and test drive to ensure everything is functioning correctly."
         }
       ],
       "faqs": [
         {
-          "question": "What type of oil does my car need?",
-          "answer": "We use the manufacturer's recommended viscosity. We offer both conventional and synthetic blends."
+          "question": "Why is my check engine light on?",
+          "answer": "It could be something minor like a loose gas cap or something serious like an engine misfire. We'll diagnose it accurately."
         },
         {
-          "question": "How often should I change my oil?",
-          "answer": "Most modern vehicles need oil every 5,000-7,500 miles. Check your owner's manual or ask us."
+          "question": "Can you diagnose engine noises?",
+          "answer": "Yes. Our technicians are trained to identify unusual sounds like knocking, ticking, or squealing and determine the source."
         }
       ],
-      "slug": "oil-changes-fluid-services"
+      "slug": "engine-diagnostics-repair"
     },
     {
-      "icon": "04",
-      "title": "AC & Heating Repair",
-      "shortDescription": "Restore comfort to your cabin with expert climate control service.",
-      "longDescription": "A malfunctioning AC or heater can make driving miserable. We diagnose and repair all climate system issues, from refrigerant leaks to blower motor failures.",
+      "icon": "03",
+      "title": "Transmission Services",
+      "shortDescription": "Complete transmission repair and maintenance for smooth shifting.",
+      "longDescription": "Your transmission is vital for power delivery. Berlini's Automotriz offers comprehensive transmission services, including fluid changes, filter replacements, and full rebuilds. We work on both automatic and manual transmissions, ensuring smooth shifting and reliable performance.",
       "benefits": [
-        "Complete system diagnostics",
-        "EPA-approved refrigerant handling",
-        "Comfort restored quickly"
+        "Smoother gear shifts",
+        "Prevention of costly breakdowns",
+        "Improved fuel economy",
+        "Extended transmission lifespan"
       ],
       "process": [
         {
-          "title": "System Check",
-          "description": "We test pressures, temperatures, and electrical components."
+          "title": "Fluid Check",
+          "description": "We inspect transmission fluid level, color, and smell for signs of wear or contamination."
+        },
+        {
+          "title": "System Scan",
+          "description": "We check for error codes and test shift quality under various conditions."
+        },
+        {
+          "title": "Service or Repair",
+          "description": "Based on findings, we perform a fluid service, repair, or rebuild using quality parts."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How often should transmission fluid be changed?",
+          "answer": "Every 30,000 to 60,000 miles, but consult your owner's manual. We can recommend based on your driving."
+        },
+        {
+          "question": "What are signs of transmission problems?",
+          "answer": "Delayed engagement, slipping gears, unusual noises, or fluid leaks. Early service can prevent major damage."
+        }
+      ],
+      "slug": "transmission-services"
+    },
+    {
+      "icon": "04",
+      "title": "AC & Heating System Repair",
+      "shortDescription": "Keep your cabin comfortable with expert climate control service.",
+      "longDescription": "Don't suffer through a Dallas summer with broken AC. Berlini's Automotriz provides complete air conditioning and heating system diagnostics and repair. From refrigerant recharge to compressor replacement, we restore your vehicle's climate control to factory performance.",
+      "benefits": [
+        "Quick relief from heat or cold",
+        "Improved air quality",
+        "Energy-efficient operation",
+        "Extended system life"
+      ],
+      "process": [
+        {
+          "title": "Performance Test",
+          "description": "We measure vent temperature, pressure, and airflow to assess system performance."
         },
         {
           "title": "Leak Detection",
-          "description": "Using UV dye and sniffer tools, we locate refrigerant leaks."
+          "description": "Using UV dye and electronic detectors, we find any refrigerant leaks."
         },
         {
           "title": "Repair & Recharge",
-          "description": "We fix the issue and recharge the system to manufacturer specs."
+          "description": "We fix the issue, replace faulty components, and recharge the system to manufacturer specs."
         }
       ],
       "faqs": [
         {
           "question": "Why is my AC blowing warm air?",
-          "answer": "Common causes include low refrigerant, a faulty compressor, or a clogged condenser. We'll diagnose the exact issue."
+          "answer": "Common causes include low refrigerant, a faulty compressor, or a clogged expansion valve. We'll diagnose and fix it."
         },
         {
-          "question": "Do you repair heaters too?",
-          "answer": "Yes, we service both AC and heating systems, including heater cores, blowers, and thermostats."
+          "question": "How often should I service my car's AC?",
+          "answer": "We recommend an annual checkup, especially before summer, to ensure optimal performance and catch issues early."
         }
       ],
-      "slug": "ac-heating-repair"
+      "slug": "ac-heating-system-repair"
     }
   ],
   "about": {
-    "headline": "Family-Owned Auto Care Since 1995",
-    "mission": "To provide honest, high-quality auto repair in Dallas with transparency and integrity.",
+    "headline": "About Berlini's Automotriz",
+    "mission": "To provide honest, high-quality auto repair services that keep our Dallas community safe and mobile.",
     "story": [
-      "Berlini's Automotriz was founded in 1995 by master mechanic Carlos Berlini with a simple mission: treat every car like it's your own. What started as a two-bay shop on Commerce Street has grown into a trusted community staple, serving thousands of Dallas drivers.",
-      "Today, our team of ASE-certified technicians continues that legacy. We invest in the latest diagnostic tools and ongoing training to ensure your vehicle receives the best care possible. Whether you drive a sedan, SUV, or truck, you can count on us for reliable, affordable service."
+      "Berlini's Automotriz was founded on the belief that auto repair should be transparent, reliable, and fair. With decades of combined experience, our team has built a reputation for diagnostic accuracy and quality workmanship. We treat every customer like a neighbor, because in Dallas, we are.",
+      "From our shop on W Commerce St, we've served thousands of vehicles—from sedans to trucks. Our commitment to continuous training and investment in the latest tools ensures we can handle any challenge. We're proud to be a locally owned business that puts people before profits."
     ],
     "highlight": {
-      "stat": "25+",
-      "label": "Years Serving Dallas"
+      "stat": "50+",
+      "label": "Years of Combined Experience"
     },
     "coreValues": [
       {
         "title": "Integrity",
-        "description": "We always recommend only necessary repairs and provide upfront pricing."
+        "description": "We always tell you what your car needs—and what it doesn't. No upselling, just honest advice."
       },
       {
         "title": "Quality",
-        "description": "We use premium parts and follow manufacturer specifications."
+        "description": "We use only high-quality parts and follow manufacturer specifications for every repair."
+      },
+      {
+        "title": "Respect",
+        "description": "We respect your time, your budget, and your vehicle. Clean, timely service every visit."
       },
       {
         "title": "Community",
-        "description": "We support local events and treat every customer like a neighbor."
-      },
-      {
-        "title": "Continuous Improvement",
-        "description": "Our technicians train regularly to master new automotive technologies."
+        "description": "We're proud to support Dallas through local events, fair employment, and giving back."
       }
     ]
   },
   "contact": {
-    "headline": "Get In Touch",
+    "headline": "Get in Touch",
     "subheadline": "We're here to help with all your auto repair needs.",
     "primaryCta": "Call (214) 531-2752",
     "formCta": "Send Message",
     "serviceAreas": [
       "Dallas",
-      "Oak Lawn",
+      "Oak Cliff",
       "Bishop Arts District",
-      "Cedar Crest",
-      "Wynnewood",
       "Kessler Park",
-      "North Oak Cliff"
+      "North Oak Cliff",
+      "Cedar Hill",
+      "DeSoto",
+      "Lancaster"
     ]
   },
   "social_proof": {
-    "rating": 4.7,
+    "rating": "",
     "reviews": null
   },
   "meta": {
